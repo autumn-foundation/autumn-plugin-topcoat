@@ -8,6 +8,8 @@ Guidance for agents that work on this crate.
 
 ## Commands
 
+CI runs each gate through `cargo xtask <task>` (`xtask/src/repo.rs`). `cargo xtask list` shows the commands. `cargo xtask ci` runs all CI tasks in order. A new CI step is a task plus one `run: cargo xtask <task>` line. Do not put logic in the YAML.
+
 `rust-toolchain.toml` pins the toolchain to Rust 1.98.1. Topcoat 0.9 needs 1.98.
 
 ```sh
